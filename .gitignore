@@ -1,0 +1,7 @@
+working/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+# Raw data withheld from git by default until redistribution approval.
+data/*.csv
