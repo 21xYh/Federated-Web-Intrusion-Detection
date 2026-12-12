@@ -11,8 +11,8 @@ Contents
 `requirements.txt`: recorded core environment versions plus unpinned ancillary dependencies; not a validated environment lock.
 `DATA_SOURCES.md`: known sources, unresolved provenance and release conditions.
 Experimental design
-Classes: Benign=0, XSS=1, SQLi=2, LFI=3. Main seeds: 42, 123, 2026. Group-aware train/validation/test ratio: 70/10/20. Main Jaccard threshold: 0.90. Character 3–4 gram hashing (5,000 buckets) plus three structural features. FedAvg and FedProx use five clients and Dirichlet alpha 10, 1, 0.1. Scalability includes preliminary 50/120-client runs and revised 5/120-client batch-16 experiments. See the notebook for exact settings. No formal privacy guarantee is claimed.
-Environment
+Classes: Benign=0, XSS=1, SQLi=2, LFI=3. Main seeds: 42, 123, 2026. Group-aware train/validation/test ratio: 70/10/20. Main Jaccard threshold: 0.90. Character 3–4 gram hashing (5,000 buckets) plus three structural features. FedAvg and FedProx use five clients and Dirichlet alpha 10, 1, 0.1. Scalability includes preliminary 50/120-client runs and revised 5/120-client batch-16 experiments. See the notebook for exact settings. No formal privacy guarantee is claimed. Additional class-specific Gradient SHAP waterfall explanations were generated for four distinct and correctly classified ID test samples representing Benign, XSS, SQLi, and LFI, using FedAvg under Medium Non-IID conditions (seed 42). These explanations are presented in a combined four-panel figure in the revised manuscript (Figure 14).
+Environment 
 Historical Kaggle environment: Python 3.13.16, PyTorch 2.11.0+cu130, CUDA 13.0, Tesla T4 GPU (14.56 GiB reported). Phase 0.3 recorded core library versions in `requirements.txt`. Select a compatible PyTorch build and GPU driver for your machine; the CPU or different GPU build may produce different runtimes and results.
 Reproduction instructions (candidate)
 Obtain authorized access to the required input datasets and prepare a local workspace. Start Jupyter from the repository root.
